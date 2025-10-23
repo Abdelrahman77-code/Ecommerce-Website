@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <link rel="stylesheet" href="css/avdo.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body> 
+ <nav class="navbar navbar-expand-lg navbar-light bg-light ">
+  <div class="container-fluid">
+    <!-- Logo -->
+    <a class="navbar-brand" href="">
+      <img src="img/download (1).png" alt="Logo" style="width: 50px; height: 50px;">
+      SmartShop
+    </a>
+
+    <!-- Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSearch" aria-controls="navbarSearch" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapse -->
+    <div class="collapse navbar-collapse" id="navbarSearch">
+      <ul class="navbar-nav w-100 justify-content-around">
+        <!-- Search -->
+        <li class="nav-item flex-grow-1">
+          <form class="d-flex">
+            <select class="form-control me-2 Categories ">
+              <option>All Categories</option>
+              <option>Electronics & Digital</option>
+              <option>Phones & Tablet</option>
+              <option>Fashion & Clothings</option>
+              <option>Telivsion & Monitor</option>
+              <option>Jewelry & Watches</option>
+              <option>Toys & Hobbies</option>
+            </select>
+            <input class="form-control me-2" type="search" placeholder="Search">
+            <button class="btn btn-outline-warning" type="submit">Search</button>
+          </form>
+        </li>
+          
+        <!-- Icons -->
+        
+        <li onclick="open_close_cart ()" class="nav-item">
+          <a class="nav-link" href="#" id="user_info"><i class="fa fa-shopping-cart" ></i> <span class="badge"></span></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <!-- Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- Collapse -->
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav w-100 justify-content-between">
+          <!-- Links -->
+          <li class="nav-item"><a class="nav-link  active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+  
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Browse Category
+            </a>
+            <ul class="dropdown-menu bg-warning" aria-labelledby="navbarDropdown" >
+              <li><a class="dropdown-item" href="#">Top 10 Offers</a></li>
+              <li><a class="dropdown-item" href="#">Electronics & Digital</a></li>
+              <li><a class="dropdown-item" href="#">Phones & Tablet</a></li>
+              <li><a class="dropdown-item" href="#">Fashion & Clothings</a></li>
+              <li><a class="dropdown-item" href="#">Telivsion & Monitor</a></li>
+              <li><a class="dropdown-item" href="#">Jewelry & Watches</a></li>
+              <li><a class="dropdown-item" href="#">Toys & Hobbies</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="" id="usernamee"></a>
+           </li>
+          <!-- Auth Buttons -->
+          <li class="nav-item"><a class="nav-link btn btn-outline-warning mx-2" href="Favoriteproducts.html">Favoriteproducts</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-outline-warning mx-2" href="login.html" id="link">Login</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-outline-warning mx-2" href="regsiter.html" id="links">SignUp</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-outline-warning" href="login.html" id="Logouto">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>  
+  <div class="slider">
+    <div class="container-fluid row mx-0">
+      <div class="col-lg-7 col-md-6 col-sm-12">
+        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner text-center">
+            <div class="carousel-item active">
+              <a href="">
+                <img src="img/banner_home2.png" class="d-block w-100" alt="Headphones">
+              </a>
+              <div class="carousel-caption d-none d-md-block text-dark">
+                
+                <p class="er"></p>
+               
+              </div>
+            </div>
+            <div class="carousel-item">
+              <a href="">
+                <img src="img/banner_home1.png" class="d-block w-100" alt="Smartwatch">
+              </a>
+              <div class="carousel-caption d-none d-md-block text-dark">
+                
+                <p class="er"></p>
+               
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div class="bandel col-lg-4 col-md-5 col-sm-12 offset-lg-1 d-flex align-items-center  justify-content-center text-center">
+        <div>
+         
+          <p class="er"></p>
+        
+        </div>
+      </div>
+    </div>
+  </div>
+ <div class="container-fluid">
+  <div class="row  boxs justify-content-between">
+    <div class="box col-12 col-md-5 col-lg-2">
+      <a href="" class="link-btn"></a>
+      <img src="img/download.jpg" alt="">
+      <div class="text">
+        <h5>dreak disk</h5>
+        <h5>deal on this</h5>
+        <div class="sale">
+          <p>Up <br> to </p>
+          <span class="text-warning "> 70%</span>
+          
+        </div>
+        <h6>shop Now</h6>
+      </div>
+    </div>
+
+    <div class="box col-12 col-md-5 col-lg-2">
+      <a href="" class="link-btn"></a>
+      <img src="img/download (4).jpg" alt="">
+      <div class="text">
+        <h5>dreak disk</h5>
+        <h5>deal on this</h5>
+        <div class="sale">
+          <p>Up <br> to </p>
+          <span class="text-warning ">70%</span>
+        
+        </div>
+        <h6 >shop Now</h6>
+      </div>
+    </div>
+
+    <div class="box col-12 col-md-5 col-lg-2">
+      <a href="" class="link-btn"></a>
+      <img src="img/download (5).jpg" alt="">
+      <div class="text">
+        <h5>dreak disk</h5>
+        <h5>deal on this</h5>
+        <div class="sale">
+          <p>Up <br> to </p>
+          <span class="text-warning ">70%</span>
+         
+        </div>
+        <h6>shop Now</h6>
+      </div>
+    </div>
+    <div class="box col-12 col-md-5 col-lg-2">
+      <a href="" class="link-btn"></a>
+      <img src="img/images.jpg" alt="">
+      <div class="text">
+        <h5>dreak disk</h5>
+        <h5>deal on this</h5>
+        <div class="sale">
+          <p>Up <br>to</p>
+          <span class="text-warning ">70%</span>
+         
+        </div>
+        <h6>shop Now</h6>
+      </div>
+    </div>
+  </div>
+ </div>
+ <div class="container-fluid rt">
+  <h2 class="bg-warning "><i class="fa-solid fa-tags"></i>Hot Dealis</h2>
+  <span class="tt bg-warning"></span>
+  <div class="cardss row" id="products">
+</div>
+</div>
+<div class="container-fluid banl">
+  <div class="row justify-content-around ">
+    <div class="r1 col-12  col-lg-5">
+      <img src="img/banner_box4.jpg" alt="">
+    </div>
+    <div class="rr col-12  col-lg-5">
+      <img src="img/banner_box5.jpg" alt="">
+    </div>
+    
+    
+  </div>
+</div>
+<div class="container-fluid rt">
+  <h2 class="bg-warning "><i class="fa-solid fa-tags"></i>Electronics</h2>
+  <span class="tt bg-warning"></span>
+  <div class="cardss row" id="products_Electronics">
+</div>
+</div>
+<div class="container-fluid rt">
+  <h2 class="bg-warning "><i class="fa-solid fa-tags"></i>appliances</h2>
+  <span class="tt bg-warning"></span>
+  <div class="cardss row" id="products_appliances">
+</div>
+</div>
+<div class="container-fluid banl">
+  <div class="row justify-content-around ">
+    <div class="r1 col-12  col-lg-3">
+      <a href=""><img src="img/banner_box1.jpg" alt=""></a>
+    </div>
+    <div class="rr col-12  col-lg-3">
+      <a href=""><img src="img/banner_box2.jpg" alt=""></a>
+    </div>
+    <div class="rr col-12  col-lg-3">
+      <a href=""><img src="img/banner_box3.jpg" alt=""></a>
+    </div>
+    
+    
+  </div>
+</div>
+<div class="container-fluid rt">
+  <h2 class="bg-warning "><i class="fa-solid fa-tags"></i>mobiles</h2>
+  <span class="tt bg-warning"></span>
+  <div class="cardss row" id="products_mobiles">
+</div>
+</div>
+<div class="footer container-fluid ">
+  <div class="row">
+    <div class=" rr col-12 col-md-5  col-lg-3">
+      <img src="img/download (1).png" alt="Logo" style="width: 100px; height: 100px;">
+      <p>"Get the latest technology at unbeatable prices, only at our electronics store!"</p>
+      <div class="icon">
+        <a href=""><i class="fa-solid fa-phone bg-warning"></i></a>
+        <a href=""><i class="fa-brands fa-facebook bg-warning"></i></a>
+        <a href=""><i class="fa-brands fa-square-instagram bg-warning"></i></a>
+        <a href=""><i class="fa-solid fa-x bg-warning"></i></a>
+      </div>
+    </div>
+    <div class=" rn col-12 col-md-5  col-lg-3">
+      <h2>find It Faat</h2>
+      <a href="">Laptops & Computers</a>
+      <a href="">Smart Phones & Tablets</a>
+      <a href="">TV & Audio</a>
+      <a href="">Appliances    </a>
+      <a href="">Jewelry & Watches</a>
+    </div>
+    <div class=" rn col-12 col-md-5  col-lg-3">
+      <h2>Quick link</h2>
+       <a href="">Your Account </a>
+       <a href="">Returns & Exchanges</a>
+       <a href="">Shipp & Delivery </a>
+       <a href="">Estimated Delivery Time    </a>
+       <a href="">Purchase Hisotry    </a>
+    </div>
+  
+    <div class="rn col-12 col-md-5 col-lg-3">
+      <h2>Servces Us</h2>
+      <a href="">Support Center </a>
+      <a href="">Term & Conditions</a>
+      <a href="">Privacy Policy</a>
+      <a href="">Help    </a>
+      <a href="">FAQS</a>
+    </div>
+  </div>
+  <div class="tt  row justify-content-between">
+    <div class="col-12 col-md-4 col-lg-5">
+      <p>@2025 Abdelrhman Fouad All Rights Reserverd</p>
+    </div>
+    <div class="col-12 col-md-4 col-lg-5">
+       <img src="img/payment_method.png" alt="">
+    </div>
+  </div>
+</div>
+ <!--الى هنضيف فيها المنتجات الى هنشاريها div دى  -->
+  <!--cartهتغير بعدين لما نشترى منتج بس موجود علشان نظبط شكل الdeafult المحتوى الى جواء دا كله سواء عنوان الصوره او كلام دا محتوى -->
+  <div class="cart">
+    <div class="top_cart">
+      <h3>cart Item <span class="count_item_cart">0</span></h3>
+      <span onclick="open_close_cart ()" class="close_cart"><i class="fa-regular fa-circle-xmark"></i></span>
+    </div>
+    <div class="items_in_cart" id="cart_items">
+      
+     
+      
+      
+    </div>
+    <div class="bottom_cart">
+      <div class="total">
+        <p>subtotal</p>
+        <p class="price_cart_total">$0</p>
+      </div>
+      <div class="button_cart">
+        <a href="checkout.html" class="btn_cart btn btn-warning">Checkout</a>
+        <span onclick="open_close_cart ()" class="btn_cart trans_bg btn  btn-outline-warning">Shop More</span>
+      </div>
+    </div>
+  </div>
+
+      
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/productss.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/user.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
